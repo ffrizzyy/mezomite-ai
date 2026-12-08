@@ -1,6 +1,11 @@
 # Mezomite.ai
 
+[![CI](https://github.com/ffrizzyy/mezomite-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/ffrizzyy/mezomite-ai/actions/workflows/ci.yml)
+[![Live](https://img.shields.io/badge/live-mezomite--ai.pages.dev-0A84FF)](https://mezomite-ai.pages.dev)
+
 Bilingual marketing site for **Mezomite.ai**, an audit and digitisation practice in Jakarta. Indonesian is the default language at the domain root, English lives under `/en/`.
+
+![Mezomite.ai Indonesian home page](docs/screenshots/home.png)
 
 **Live:** <https://mezomite-ai.pages.dev> — pushed to `main`, built and published by CI.
 
